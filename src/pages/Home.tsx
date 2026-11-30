@@ -21,9 +21,9 @@ const highlights = [
 ]
 
 const sisterHotels = [
-  { key: 'sister1', image: '/images/homefond.png' },
-  { key: 'sister2', image: '/images/3.jpg' },
-  { key: 'sister3', image: '/images/images.jpg' },
+  { key: 'sister1', image: '/images/homefond.png', link: 'https://www.hotel-la-colongette.com' },
+  { key: 'sister2', image: '/images/3.jpg', link: 'https://www.hotel-royal-palace.com' },
+  { key: 'sister3', image: '/images/images.jpg', link: 'https://www.hotel-vezobeach.com' },
 ]
 
 export default function Home() {
@@ -129,7 +129,9 @@ export default function Home() {
             {sisterHotels.map((h) => (
               <div key={h.key} className="bg-white rounded-md overflow-hidden shadow-card">
                 <div className="aspect-[4/3] overflow-hidden">
-                  <img src={h.image} alt={t(`home.${h.key}Name`)} className="w-full h-full object-cover" loading="lazy" />
+                  <a href={h.link} target="_blank" rel="noopener noreferrer" className="block h-full">
+                    <img src={h.image} alt={t(`home.${h.key}Name`)} className="w-full h-full object-cover" loading="lazy" />
+                  </a>
                 </div>
                 <div className="p-6">
                   <h3 className="font-serif text-lg mb-1">{t(`home.${h.key}Name`)}</h3>
