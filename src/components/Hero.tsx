@@ -5,15 +5,13 @@ import BookingBar from './BookingBar'
 /**
  * Hero
  * ----
- * Full-screen hero replicating the reference photo:
- * - Full-bleed building image (dusk lighting)
+ * Full-screen hero:
+ * - Full-bleed Marina Beach hotel and pool image
  * - Centered title with turquoise divider
  * - Tagline in italic serif
  * - Floating white booking bar overlapping the bottom edge
  *
- * IMAGE: /public/images/imgcouverture.png
- * Replace this file (same name) with your own high-resolution photo
- * (recommended: 2400x1600px, dusk/twilight lighting for best contrast).
+ * IMAGE: /public/images/Photo-restaurant-1.webp
  */
 export default function Hero() {
   const { t } = useTranslation()
@@ -25,19 +23,16 @@ export default function Hero() {
       {/* Background image — seul ce conteneur est clipé */}
       <div className="absolute inset-0 overflow-hidden">
         {/*
-          Cette image est le plus gros élément du premier affichage : c'est elle
-          qui décide de la vitesse perçue du site. `fetchPriority="high"` la fait
-          passer devant le reste dans la file du navigateur, `width`/`height`
-          réservent sa place pour que la page ne saute pas quand elle arrive, et
-          `loading="eager"` interdit tout report. Un `<link rel="preload">` dans
-          index.html la lance avant même que React ne démarre.
+          Cette image est le plus gros élément du premier affichage : `fetchPriority`
+          la priorise dans le navigateur, et `loading="eager"` évite d'en différer
+          le chargement.
         */}
         
         <img
-          src="/images/imgcouverture.png"
-          alt="Marina Beach Toamasina — façade de l'hôtel au crépuscule"
-          width={1382}
-          height={745}
+          src="/images/Photo-restaurant-1.webp"
+          alt="Marina Beach Toamasina — hôtel et piscine"
+          width={1200}
+          height={800}
           loading="eager"
           fetchPriority="high"
           decoding="async"

@@ -47,7 +47,7 @@ export default function ImageGallery({ images, columns = 3 }: ImageGalleryProps)
             key={img.id}
             type="button"
             onClick={() => setActiveIndex(idx)}
-            className="group relative aspect-[4/3] overflow-hidden rounded-md bg-gray-100"
+            className="group relative aspect-[4/3] overflow-hidden bg-gray-100"
           >
             <img
               src={resolveImageUrl(img.src)}

@@ -65,6 +65,7 @@ export default function BookingReservationForm() {
         adults: state.adults,
         children: state.children,
         roomId: searchParams.get('room') || undefined,
+        roomName: searchParams.get('roomName') || undefined,
       })
 
       if (result.error) {
@@ -92,18 +93,19 @@ export default function BookingReservationForm() {
   )}`
 
   const inputClass =
-    'w-full border border-gray-300 focus:border-gold-500 focus:ring-1 focus:ring-gold-500/30 px-4 py-3 text-sm outline-none transition-colors bg-white'
+    'w-full rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-sm text-charcoal outline-none transition-colors placeholder:text-gray-400 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20'
+  const labelClass = 'mb-2 block text-sm font-medium text-charcoal'
 
   return (
     <form onSubmit={handleSubmit} className="mt-8 border-t border-gray-200 pt-7 space-y-5">
       <div>
-        <h3 className="font-serif text-lg mb-1">{t('booking.guestDetails')}</h3>
+        <h3 className="font-sans text-lg font-medium text-charcoal mb-1">{t('booking.guestDetails')}</h3>
         <p className="text-sm text-gray-500">{summary}</p>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="booking-name" className="block text-xs uppercase tracking-widest2 text-gray-500 mb-2">
+          <label htmlFor="booking-name" className={labelClass}>
             {t('contact.nameLabel')} *
           </label>
           <input
@@ -117,7 +119,7 @@ export default function BookingReservationForm() {
           {errors.name && <p className="text-red-500 text-xs mt-1">Ce champ est requis</p>}
         </div>
         <div>
-          <label htmlFor="booking-email" className="block text-xs uppercase tracking-widest2 text-gray-500 mb-2">
+          <label htmlFor="booking-email" className={labelClass}>
             {t('contact.emailLabel')} *
           </label>
           <input
@@ -133,7 +135,7 @@ export default function BookingReservationForm() {
       </div>
 
       <div>
-        <label htmlFor="booking-phone" className="block text-xs uppercase tracking-widest2 text-gray-500 mb-2">
+        <label htmlFor="booking-phone" className={labelClass}>
           {t('contact.phoneLabel')}
         </label>
         <input
@@ -152,13 +154,13 @@ export default function BookingReservationForm() {
       </button>
 
       {status === 'success' && (
-        <div className="flex items-center gap-2 text-green-700 bg-green-50 border border-green-200 px-4 py-3 rounded text-sm">
+        <div className="flex items-center gap-2 rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
           <CheckCircle size={18} /> {t('booking.successMessage')}
         </div>
       )}
       {status === 'error' && (
         <div role="alert"
-          className="flex items-start gap-2 text-red-700 bg-red-50 border border-red-200 px-4 py-3 rounded text-sm">
+          className="flex items-start gap-2 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
           <AlertCircle size={18} className="shrink-0 mt-0.5" />
           <span>{reason || t('booking.errorMessage')}</span>
         </div>

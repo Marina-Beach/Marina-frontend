@@ -22,6 +22,7 @@ export default function RoomCard({ room, featured = false, availability }: RoomC
   const english = i18n.resolvedLanguage?.startsWith('en')
   const roomName = (english ? room.nameEn : room.name) || t(`${base}.name`)
   const roomDescription = (english ? room.descriptionEn : room.description) || t(`${base}.description`)
+  const bookingQuery = new URLSearchParams({ room: room.id, roomName })
   return (
     <div className="group bg-white shadow-card rounded-md overflow-hidden flex flex-col h-full">
       {/* Image */}
@@ -76,7 +77,7 @@ export default function RoomCard({ room, featured = false, availability }: RoomC
         
         {/* Bouton de réservation */}
         <Link
-          to={`/contact?room=${room.id}#booking`}
+          to={`/contact?${bookingQuery.toString()}#booking`}
           className="btn-outline !py-2.5 !px-5 text-xs text-center"
         >
           {t('rooms.bookThisRoom')}
