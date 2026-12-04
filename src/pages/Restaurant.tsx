@@ -17,12 +17,19 @@ export default function Restaurant() {
       <PageHero image="/images/Photo-Bar-et-Restaurants-1200.jpg" title={t('restaurant.heroTitle')} subtitle={t('restaurant.heroSubtitle')} />
 
       {/* Section intro */}
-      <AnimatedSection className="container-luxe py-20 md:py-24">
-        <SectionHeading
-          eyebrow={t('restaurant.sectionEyebrow')}
-          title={t('restaurant.sectionTitle')}
-          text={t('restaurant.sectionText')}
-        />
+      <AnimatedSection className="container-luxe py-16 md:py-20">
+        <div className="mx-auto max-w-6xl rounded-2xl border border-gold-200/70 bg-white px-6 py-12 text-center md:px-16 md:py-14">
+          <div className="mx-auto mb-7 h-1 w-16 rounded-full bg-gold-500" />
+          <div className="mb-4 text-xs font-medium uppercase tracking-widest2 text-gold-600 md:text-sm">
+            {t('restaurant.sectionEyebrow')}
+          </div>
+          <h2 className="mx-auto max-w-4xl text-balance font-sans text-4xl font-medium leading-[1.12] text-charcoal md:text-5xl">
+            {t('restaurant.sectionTitle')}
+          </h2>
+          <p className="mx-auto mt-7 max-w-4xl text-center text-base leading-8 text-gray-600 md:text-lg md:leading-8">
+            {t('restaurant.sectionText')}
+          </p>
+        </div>
       </AnimatedSection>
 
       {/* Warm table + Dishes + Bar (3-column feature) */}
@@ -47,36 +54,49 @@ export default function Restaurant() {
       </section>
 
       {/* Hours + Specialties */}
-      <AnimatedSection className="container-luxe py-20 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-16">
-        <div>
-          <h3 className="font-serif text-2xl mb-6 flex items-center gap-3">
-            <Clock className="text-gold-500" size={24} /> {t('restaurant.hoursTitle')}
-          </h3>
-          <div className="space-y-4">
-            {[
-              ['breakfast', 'breakfastHours'],
-              ['lunch', 'lunchHours'],
-              ['dinner', 'dinnerHours'],
-            ].map(([label, hours]) => (
-              <div key={label} className="flex justify-between border-b border-gray-100 pb-3">
-                <span className="font-medium text-charcoal">{t(`restaurant.${label}`)}</span>
-                <span className="text-gray-600">{t(`restaurant.${hours}`)}</span>
-              </div>
-            ))}
+      <AnimatedSection className="bg-cream py-16 md:py-20">
+        <div className="container-luxe grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div className="rounded-2xl bg-white p-7 shadow-card md:p-10">
+            <h3 className="mb-9 flex items-center gap-4 font-sans text-2xl font-medium text-charcoal md:text-3xl">
+              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-cream">
+                <Clock className="text-gold-600" size={25} strokeWidth={1.7} />
+              </span>
+              {t('restaurant.hoursTitle')}
+            </h3>
+            <div>
+              {[
+                ['breakfast', 'breakfastHours'],
+                ['lunch', 'lunchHours'],
+                ['dinner', 'dinnerHours'],
+              ].map(([label, hours], idx) => (
+                <div
+                  key={label}
+                  className={`flex items-center justify-between gap-4 py-5 ${
+                    idx < 2 ? 'border-b border-gray-100' : ''
+                  }`}
+                >
+                  <span className="font-medium text-charcoal">{t(`restaurant.${label}`)}</span>
+                  <span className="shrink-0 font-medium text-gold-700">{t(`restaurant.${hours}`)}</span>
+                </div>
+              ))}
+            </div>
           </div>
-        </div>
-        <div>
-          <h3 className="font-serif text-2xl mb-6 flex items-center gap-3">
-            <ChefHat className="text-gold-500" size={24} /> {t('restaurant.specialtiesTitle')}
-          </h3>
-          <ul className="space-y-3">
-            {specialties.map((key) => (
-              <li key={key} className="flex items-center gap-3 text-gray-700">
-                <span className="w-1.5 h-1.5 rounded-full bg-gold-500 shrink-0" />
-                {t(`restaurant.${key}`)}
-              </li>
-            ))}
-          </ul>
+          <div className="rounded-2xl bg-white p-7 shadow-card md:p-10">
+            <h3 className="mb-9 flex items-center gap-4 font-sans text-2xl font-medium text-charcoal md:text-3xl">
+              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-cream">
+                <ChefHat className="text-gold-600" size={25} strokeWidth={1.7} />
+              </span>
+              {t('restaurant.specialtiesTitle')}
+            </h3>
+            <ul className="space-y-5">
+              {specialties.map((key) => (
+                <li key={key} className="flex items-start gap-4 text-charcoal">
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-gold-500" />
+                  <span className="leading-6">{t(`restaurant.${key}`)}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </AnimatedSection>
 

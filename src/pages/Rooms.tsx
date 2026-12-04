@@ -117,19 +117,35 @@ export default function Rooms() {
       <PageHero image="/images/Photo-titre.jpg" title={t('rooms.heroTitle')} subtitle={t('rooms.heroSubtitle')} />
 
       {/* Intro */}
-      <AnimatedSection className="container-luxe py-20 md:py-24">
-        <SectionHeading eyebrow={t('common.ourStory')} title={t('rooms.introTitle')} text={t('rooms.introText')} />
+      <AnimatedSection className="container-luxe py-16 md:py-20">
+        <div className="mx-auto max-w-6xl rounded-2xl border border-gold-200/70 bg-white px-6 py-12 text-center md:px-16 md:py-14">
+          <div className="mx-auto mb-7 h-1 w-16 rounded-full bg-gold-500" />
+          <div className="mb-4 text-xs font-medium uppercase tracking-widest2 text-gold-600 md:text-sm">
+            {t('common.ourStory')}
+          </div>
+          <h2 className="mx-auto max-w-4xl text-balance font-sans text-4xl font-medium leading-[1.12] text-charcoal md:text-5xl">
+            {t('rooms.introTitle')}
+          </h2>
+          <p className="mx-auto mt-7 max-w-4xl text-center text-base leading-8 text-gray-600 md:text-lg md:leading-8">
+            {t('rooms.introText')}
+          </p>
+        </div>
       </AnimatedSection>
 
       {/* Amenities */}
-      <section className="bg-cream py-16">
+      <section className="bg-cream py-16 md:py-20">
         <div className="container-luxe">
-          <h2 className="font-serif text-2xl text-center mb-10">{t('rooms.amenitiesTitle')}</h2>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-4xl mx-auto">
+          <div className="mb-10 text-center md:mb-12">
+            <div className="mx-auto mb-5 h-1 w-14 rounded-full bg-gold-500" />
+            <h2 className="font-sans text-2xl font-medium text-charcoal md:text-3xl">{t('rooms.amenitiesTitle')}</h2>
+          </div>
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {(t('rooms.amenities', { returnObjects: true }) as string[]).map((item) => (
-              <div key={item} className="flex items-center gap-2 text-sm text-charcoal">
-                <Check size={16} className="text-gold-500 shrink-0" />
-                {item}
+              <div key={item} className="flex min-h-[80px] items-center gap-4 rounded-2xl bg-white px-5 py-4 shadow-sm transition-shadow duration-300 hover:shadow-card">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cream">
+                  <Check size={18} className="text-gold-600" strokeWidth={1.8} />
+                </span>
+                <span className="text-sm font-medium leading-5 text-charcoal md:text-base">{item}</span>
               </div>
             ))}
           </div>
