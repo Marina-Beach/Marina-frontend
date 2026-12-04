@@ -14,7 +14,12 @@ export default function Restaurant() {
 
   return (
     <>
-      <PageHero image="/images/Photo-Bar-et-Restaurants-1200.jpg" title={t('restaurant.heroTitle')} subtitle={t('restaurant.heroSubtitle')} />
+      <PageHero
+        image="/images/Photo-Bar-et-Restaurants-1200.jpg"
+        title={t('restaurant.heroTitle')}
+        subtitle={t('restaurant.heroSubtitle')}
+        expanded
+      />
 
       {/* Section intro */}
       <AnimatedSection className="container-luxe py-16 md:py-20">

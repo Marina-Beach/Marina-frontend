@@ -14,15 +14,22 @@ export default function Contact() {
 
   return (
     <>
-      <PageHero image="/images/Photo-Gallerie-4-1200.jpg" title={t('contact.heroTitle')} subtitle={t('contact.heroSubtitle')} />
+      <PageHero
+        image="/images/Photo-Gallerie-4-1200.jpg"
+        title={t('contact.heroTitle')}
+        subtitle={t('contact.heroSubtitle')}
+        expanded
+      />
 
       {/* Booking section */}
-      <section id="booking" className="container-luxe -mt-10 relative z-20">
+      <section id="booking" className="container-luxe relative z-20 -mt-10 scroll-mt-24">
         <AnimatedSection>
           <BookingProvider>
-            <div className="bg-white rounded-md shadow-soft-lg p-6 md:p-8">
-              <h2 className="font-serif text-xl mb-1">{t('booking.title')}</h2>
-              <p className="text-sm text-gray-500 mb-6">{t('booking.subtitle')}</p>
+            <div className="overflow-hidden rounded-2xl border-t-4 border-gold-500 bg-white p-6 shadow-soft-lg md:p-9">
+              <div className="mb-7">
+                <h2 className="font-sans text-2xl font-medium text-charcoal">{t('booking.title')}</h2>
+                <p className="mt-2 text-sm leading-6 text-gray-500">{t('booking.subtitle')}</p>
+              </div>
               <BookingBar floating={false} />
               <BookingReservationForm />
             </div>
@@ -31,64 +38,72 @@ export default function Contact() {
       </section>
 
       {/* Contact form + info */}
-      <AnimatedSection className="container-luxe py-20 md:py-24 grid grid-cols-1 lg:grid-cols-3 gap-12">
-        <div className="lg:col-span-2">
-          <SectionHeading center={false} title={t('contact.formTitle')} text={t('contact.formText')} />
-          <div className="mt-10">
-            <ContactForm />
+      <AnimatedSection className="bg-cream py-16 md:py-24">
+        <div className="container-luxe grid grid-cols-1 gap-8 lg:grid-cols-3 lg:gap-10">
+          <div className="rounded-2xl bg-white p-6 shadow-card md:p-9 lg:col-span-2">
+            <SectionHeading center={false} title={t('contact.formTitle')} text={t('contact.formText')} />
+            <div className="mt-9">
+              <ContactForm />
+            </div>
           </div>
-        </div>
 
-        <div>
-          <h3 className="font-serif text-xl mb-6">{t('contact.infoTitle')}</h3>
-          <div className="space-y-6 text-sm">
-            <div className="flex items-start gap-3">
-              <MapPin size={18} className="text-gold-500 mt-0.5 shrink-0" />
-              <div>
-                <div className="font-medium text-charcoal">{t('contact.addressLabel')}</div>
-                <div className="text-gray-600">{t('contact.address')}</div>
+          <div className="rounded-2xl bg-charcoal p-7 text-white md:p-9">
+            <h3 className="mb-7 font-sans text-2xl font-medium">{t('contact.infoTitle')}</h3>
+            <div className="space-y-7 text-sm">
+              <div className="flex items-start gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10">
+                  <MapPin size={18} className="text-gold-400" />
+                </span>
+                <div className="pt-1">
+                  <div className="mb-1 font-medium text-white">{t('contact.addressLabel')}</div>
+                  <div className="leading-6 text-white/70">{t('contact.address')}</div>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10">
+                  <Phone size={18} className="text-gold-400" />
+                </span>
+                <div className="pt-1">
+                  <div className="mb-1 font-medium text-white">{t('contact.phoneInfoLabel')}</div>
+                  <a href="tel:+261344904040" className="block text-white/70 transition-colors hover:text-gold-300">+261 34 49 040 40</a>
+                  <a href="tel:+261204449040" className="mt-1 block text-white/70 transition-colors hover:text-gold-300">+261 20 44 490 40</a>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10">
+                  <Mail size={18} className="text-gold-400" />
+                </span>
+                <div className="min-w-0 pt-1">
+                  <div className="mb-1 font-medium text-white">{t('contact.emailInfoLabel')}</div>
+                  <a href="mailto:marinabeach.resa@moov.mg" className="break-all text-white/70 transition-colors hover:text-gold-300">
+                    marinabeach.resa@moov.mg
+                  </a>
+                </div>
               </div>
             </div>
-            <div className="flex items-start gap-3">
-              <Phone size={18} className="text-gold-500 mt-0.5 shrink-0" />
-              <div>
-                <div className="font-medium text-charcoal">{t('contact.phoneInfoLabel')}</div>
-                <a href="tel:+261344904040" className="text-gray-600 hover:text-gold-600 block">+261 34 49 040 40</a>
-                <a href="tel:+261204449040" className="text-gray-600 hover:text-gold-600 block">+261 20 44 490 40</a>
-              </div>
-            </div>
-            <div className="flex items-start gap-3">
-              <Mail size={18} className="text-gold-500 mt-0.5 shrink-0" />
-              <div>
-                <div className="font-medium text-charcoal">{t('contact.emailInfoLabel')}</div>
-                <a href="mailto:marinabeach.resa@moov.mg" className="text-gray-600 hover:text-gold-600 block">
-                  marinabeach.resa@moov.mg
+
+            <div className="mt-9 border-t border-white/15 pt-7">
+              <h3 className="mb-4 font-sans text-lg font-medium">{t('contact.socialTitle')}</h3>
+              <div className="flex items-center gap-3">
+                <a
+                  href="https://www.facebook.com/hotelmarinabeachtoamasina"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-gold-400 transition-colors hover:bg-gold-500 hover:text-white"
+                  aria-label="Facebook"
+                >
+                  <Facebook size={18} />
+                </a>
+                <a
+                  href="https://www.instagram.com/hotelmarinabeach_toamasina/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-gold-400 transition-colors hover:bg-gold-500 hover:text-white"
+                  aria-label="Instagram"
+                >
+                  <Instagram size={18} />
                 </a>
               </div>
-            </div>
-          </div>
-
-          <div className="mt-10">
-            <h3 className="font-serif text-xl mb-4">{t('contact.socialTitle')}</h3>
-            <div className="flex items-center gap-4">
-              <a
-                href="https://www.facebook.com/hotelmarinabeachtoamasina"
-                target="_blank"
-                rel="noreferrer"
-                className="w-10 h-10 rounded-full bg-cream flex items-center justify-center text-gold-600 hover:bg-gold-500 hover:text-white transition-colors"
-                aria-label="Facebook"
-              >
-                <Facebook size={18} />
-              </a>
-              <a
-                href="https://www.instagram.com/hotelmarinabeach_toamasina/"
-                target="_blank"
-                rel="noreferrer"
-                className="w-10 h-10 rounded-full bg-cream flex items-center justify-center text-gold-600 hover:bg-gold-500 hover:text-white transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram size={18} />
-              </a>
             </div>
           </div>
         </div>
@@ -98,8 +113,8 @@ export default function Contact() {
       <section className="bg-cream py-20 md:py-24">
         <div className="container-luxe">
           <SectionHeading title={t('contact.mapTitle')} />
-          <div className="mt-10">
-            <GoogleMap />
+          <div className="mt-10 overflow-hidden rounded-2xl shadow-card">
+            <GoogleMap className="rounded-2xl" />
           </div>
         </div>
       </section>

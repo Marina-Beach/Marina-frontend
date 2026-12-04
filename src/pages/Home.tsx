@@ -38,7 +38,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-
       {/* Spacer for floating booking bar overlap */}
       <div className="h-16 md:h-14" />
 

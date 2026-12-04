@@ -114,7 +114,12 @@ export default function Rooms() {
 
   return (
     <>
-      <PageHero image="/images/Photo-titre.jpg" title={t('rooms.heroTitle')} subtitle={t('rooms.heroSubtitle')} />
+      <PageHero
+        image="/images/Photo-titre.jpg"
+        title={t('rooms.heroTitle')}
+        subtitle={t('rooms.heroSubtitle')}
+        expanded
+      />
 
       {/* Intro */}
       <AnimatedSection className="container-luxe py-16 md:py-20">
