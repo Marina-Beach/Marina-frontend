@@ -65,6 +65,7 @@ export default function BookingReservationForm() {
         adults: state.adults,
         children: state.children,
         roomId: searchParams.get('room') || undefined,
+        roomName: searchParams.get('roomName') || undefined,
       })
 
       if (result.error) {

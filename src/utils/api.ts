@@ -222,6 +222,7 @@ export const api = {
     adults: number
     children: number
     roomId?: string
+    roomName?: string
   }) => sendRequest('reservation', {
     name: data.guestName,
     email: data.guestEmail,
@@ -232,6 +233,7 @@ export const api = {
     adults: data.adults,
     children: data.children,
     roomId: data.roomId,
+    roomName: data.roomName,
   }),
 
   // Contact
