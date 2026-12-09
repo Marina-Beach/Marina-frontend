@@ -49,7 +49,7 @@ const fr = {
     service1Text: "Des espaces spacieux et raffinés, pensés pour votre confort absolu.",
     service2Title: 'Restaurant & Cuisine du Monde',
     service2Text: 'Saveurs authentiques malgaches et inspirations internationales.',
-    service3Title: 'Piscine & Spa',
+    service3Title: 'Piscine & Bien-être',
     service3Text: 'Un jardin luxuriant, une piscine et des soins pour se ressourcer.',
     service4Title: 'Réunions & Événements',
     service4Text: 'Des espaces élégants pour séminaires, mariages et réceptions.',

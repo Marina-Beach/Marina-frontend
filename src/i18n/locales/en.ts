@@ -49,7 +49,7 @@ const en = {
     service1Text: 'Spacious, refined spaces designed for your absolute comfort.',
     service2Title: 'Restaurant & World Cuisine',
     service2Text: 'Authentic Malagasy flavours with international inspirations.',
-    service3Title: 'Pool & Spa',
+    service3Title: 'Pool & Wellness',
     service3Text: 'A lush garden, swimming pool and treatments to recharge.',
     service4Title: 'Meetings & Events',
     service4Text: 'Elegant spaces for seminars, weddings and receptions.',
