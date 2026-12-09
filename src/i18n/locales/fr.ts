@@ -92,7 +92,7 @@ const fr = {
     retry: 'Réessayer',
     loading: 'Chargement des chambres…',
     heroTitle: 'Chambres & Suites',
-    heroSubtitle: 'Offrez-vous une expérience unique, où chaque détail est pensé pour votre bien-être',
+    heroSubtitle: 'Des chambres et suites élégantes, pensées pour un séjour tout en confort',
     introTitle: 'Un cocon de confort et de raffinement',
     introText:
       "Chambres spacieuses, service d'exception et atmosphère prestigieuse font de votre séjour au Marina Beach un véritable moment d'exception. Chaque chambre a été conçue pour allier confort moderne et élégance intemporelle.",
@@ -185,7 +185,7 @@ const fr = {
     spaAlt: 'Spa',
     spaAmbianceAlt: 'Ambiance spa',
     heroTitle: 'Piscine & Bien-être',
-    heroSubtitle: "Offrez-vous une expérience unique, où chaque détail est pensé pour votre bien-être",
+    heroSubtitle: 'Détente au bord de l’eau et soins pour se ressourcer',
     poolEyebrow: 'La piscine',
     poolTitle: 'Un jardin luxuriant pour vous ressourcer',
     poolText:
