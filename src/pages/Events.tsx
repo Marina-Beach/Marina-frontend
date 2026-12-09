@@ -27,7 +27,7 @@ const equipmentCards = [
   { key: 'equipment3', image: '/images/events/events/wifi-router.jpg', icon: Wifi },
   { key: 'equipment4', image: '/images/events/events/climatisation.png', icon: Snowflake },
   { key: 'equipment5', image: '/images/events/events/catering-buffet.jpg', icon: Utensils },
-  { key: 'equipment6', image: '/images/Photo-Evenements-1200.jpg', icon: Lightbulb },
+  { key: 'equipment6', image: '/images/Salle%20de%20banquet%20tropicale%20%C3%A9l%C3%A9gante.png', icon: Lightbulb },
 ]
 
 export default function Events() {
@@ -166,7 +166,7 @@ export default function Events() {
   return (
     <>
       <PageHero
-        image="/images/Photo-Evenements-1200.jpg"
+        image="/images/Salle%20de%20banquet%20tropicale%20%C3%A9l%C3%A9gante.png"
         title={t('events.heroTitle')}
         subtitle={t('events.heroSubtitle')}
         expanded

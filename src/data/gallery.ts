@@ -27,7 +27,7 @@ export const galleryImages: GalleryImage[] = [
 
   { id: 'pool-1', src: '/images/pool/pool-1.jpg', alt: 'Piscine extérieure bordée de palmiers', altEn: 'Outdoor pool lined with palm trees', category: 'pool' },
 
-  { id: 'events-1', src: '/images/Photo-Evenements-1200.jpg', alt: 'Salle de réunion et événements', altEn: 'Meeting and event room', category: 'events' },
+  { id: 'events-1', src: '/images/Salle%20de%20banquet%20tropicale%20%C3%A9l%C3%A9gante.png', alt: 'Salle de réunion et événements', altEn: 'Meeting and event room', category: 'events' },
   { id: 'events-2', src: '/images/Photo-Gallerie-1-1200.jpg', alt: 'Salle de conférence professionnelle', altEn: 'Professional conference room', category: 'events' },
   { id: 'events-3', src: '/images/Photo-Gallerie-2-1200.jpg', alt: 'Espace de réception pour événements', altEn: 'Reception space for events', category: 'events' },
 

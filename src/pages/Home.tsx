@@ -11,7 +11,7 @@ const services = [
   { key: 'service1', icon: BedDouble, image: '/images/Photo-chambre.jpg', link: '/chambres-suites' },
   { key: 'service2', icon: UtensilsCrossed, image: '/images/Photo-Bar-et-Restaurants-1200.jpg', link: '/restaurant' },
   { key: 'service3', icon: Waves, image: '/images/Photo-Gallerie-2-1200.jpg', link: '/piscine-bien-etre' },
-  { key: 'service4', icon: PartyPopper, image: '/images/Photo-Evenements-1200.jpg', link: '/reunions-evenements' },
+  { key: 'service4', icon: PartyPopper, image: '/images/Salle%20de%20banquet%20tropicale%20%C3%A9l%C3%A9gante.png', link: '/reunions-evenements' },
 ]
 
 const highlights = [
