@@ -62,6 +62,7 @@ const en = {
     highlight3Text: 'A team attentive to every detail of your stay.',
     offersEyebrow: 'Special Offers',
     offersTitle: 'Stay with Benefits',
+    bookOffer: 'Book this offer',
     offer1Title: 'Romantic Getaway',
     offer1Text: 'Superior room, bottle of wine and breakfast included.',
     offer2Title: 'Wellness Escape',

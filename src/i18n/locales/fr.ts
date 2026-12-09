@@ -62,6 +62,7 @@ const fr = {
     highlight3Text: "Une équipe attentive à chaque détail de votre séjour.",
     offersEyebrow: 'Offres spéciales',
     offersTitle: 'Séjournez avec avantages',
+    bookOffer: 'Réserver cette offre',
     offer1Title: 'Séjour Romantique',
     offer1Text: 'Chambre supérieure, bouteille de vin et petit-déjeuner inclus.',
     offer2Title: 'Escapade Bien-être',
