@@ -11,7 +11,7 @@ import BookingBar from './BookingBar'
  * - Tagline in italic serif
  * - Floating white booking bar overlapping the bottom edge
  *
- * IMAGE: /public/images/Photo-restaurant-1.webp
+ * IMAGE: /public/images/imgcouverture.png
  */
 export default function Hero() {
   const { t } = useTranslation()
@@ -29,10 +29,10 @@ export default function Hero() {
         */}
         
         <img
-          src="/images/Photo-restaurant-1.webp"
+          src="/images/imgcouverture.png"
           alt={t('home.heroAlt')}
-          width={1200}
-          height={800}
+          width={1536}
+          height={792}
           loading="eager"
           fetchPriority="high"
           decoding="async"
