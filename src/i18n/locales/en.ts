@@ -92,6 +92,7 @@ const en = {
     retry: 'Retry',
     loading: 'Loading rooms…',
     heroTitle: 'Rooms & Suites',
+    eyebrow: 'Our rooms',
     heroSubtitle: 'Elegant rooms and suites, designed for a stay in complete comfort',
     introTitle: 'A cocoon of comfort and refinement',
     introText:

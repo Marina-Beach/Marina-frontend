@@ -126,7 +126,7 @@ export default function Rooms() {
         <div className="mx-auto max-w-6xl rounded-2xl border border-gold-200/70 bg-white px-6 py-12 text-center md:px-16 md:py-14">
           <div className="mx-auto mb-7 h-1 w-16 rounded-full bg-gold-500" />
           <div className="mb-4 text-xs font-medium uppercase tracking-widest2 text-gold-600 md:text-sm">
-            {t('common.ourStory')}
+            {t('rooms.eyebrow')}
           </div>
           <h2 className="mx-auto max-w-4xl text-balance font-sans text-4xl font-medium leading-[1.12] text-charcoal md:text-5xl">
             {t('rooms.introTitle')}

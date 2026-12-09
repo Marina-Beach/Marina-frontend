@@ -92,6 +92,7 @@ const fr = {
     retry: 'Réessayer',
     loading: 'Chargement des chambres…',
     heroTitle: 'Chambres & Suites',
+    eyebrow: 'Nos chambres',
     heroSubtitle: 'Des chambres et suites élégantes, pensées pour un séjour tout en confort',
     introTitle: 'Un cocon de confort et de raffinement',
     introText:
