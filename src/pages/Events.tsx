@@ -10,7 +10,6 @@ import {
   Utensils,
   Lightbulb,
   CalendarDays,
-  MessageSquare,
   ArrowRight,
 } from 'lucide-react'
 import { useState, useEffect } from 'react'
@@ -29,12 +28,6 @@ const equipmentCards = [
   { key: 'equipment4', image: '/images/events/events/climatisation.png', icon: Snowflake },
   { key: 'equipment5', image: '/images/events/events/catering-buffet.jpg', icon: Utensils },
   { key: 'equipment6', image: '/images/Photo-Evenements-1200.jpg', icon: Lightbulb },
-]
-
-const quoteHighlights = [
-  { title: 'events.dateLabel', description: 'events.dateHelp', icon: CalendarDays },
-  { title: 'events.guestCountLabel', description: 'events.guestCountHelp', icon: Users },
-  { title: 'contact.messageLabel', description: 'events.messageHelp', icon: MessageSquare },
 ]
 
 export default function Events() {
@@ -256,19 +249,6 @@ export default function Events() {
             <p className="mt-5 max-w-lg text-sm leading-7 text-white/75 md:text-base">
               {t('events.formText')}
             </p>
-            <div className="my-7 h-px max-w-lg bg-white/20" />
-            <p className="mb-5 text-sm leading-6 text-white/70">{t('events.formIntro')}</p>
-            <div className="max-w-lg space-y-3">
-              {quoteHighlights.map(({ title, description, icon: Icon }) => (
-                <div key={title} className="flex items-start gap-4 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-4">
-                  <Icon size={19} className="mt-0.5 shrink-0 text-gold-400" strokeWidth={1.8} />
-                  <div>
-                    <h3 className="text-sm font-semibold text-white">{t(title)}</h3>
-                    <p className="mt-1 text-xs leading-5 text-white/65">{t(description)}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
 
           <div className="overflow-hidden rounded-2xl border-t-4 border-gold-500 bg-white shadow-soft-lg">
