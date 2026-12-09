@@ -33,7 +33,7 @@ const fr = {
     home: 'Accueil',
   },
   hero: {
-    title: 'Hotel Marina Beach',
+    title: 'Hôtel Marina Beach',
     subtitle: 'TOAMASINA',
     tagline: "Une adresse de charme au cœur de Toamasina",
   },

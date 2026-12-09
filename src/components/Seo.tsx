@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 
 const SITE_URL = 'https://www.hotelmarinabeach.com'
-const SITE_NAME = 'Hotel Marina Beach Toamasina'
+const SITE_NAME = 'Hôtel Marina Beach Toamasina'
 const OG_IMAGE = `${SITE_URL}/images/Photo-Gallerie-1-1200.jpg`
 
 const pages = {
