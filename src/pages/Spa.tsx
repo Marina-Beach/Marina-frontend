@@ -53,13 +53,13 @@ export default function Spa() {
         <div className="relative mx-auto h-[390px] w-full max-w-[560px] sm:h-[480px]">
           <img
             src="/images/Photo-Spa-et-Detente-2.jpg"
-            alt="Piscine"
+            alt={t('spa.poolAlt')}
             className="absolute right-0 top-0 h-[82%] w-[82%] rounded-2xl object-cover shadow-card"
             loading="lazy"
           />
           <img
             src="/images/Photo-Gallerie-2-1200.jpg"
-            alt="Piscine et jardin"
+            alt={t('spa.poolGardenAlt')}
             className="absolute bottom-0 left-0 h-[56%] w-[52%] rounded-2xl border-[6px] border-white object-cover shadow-card"
             loading="lazy"
           />
@@ -72,13 +72,13 @@ export default function Spa() {
           <div className="relative order-2 mx-auto h-[390px] w-full max-w-[560px] sm:h-[480px] lg:order-1">
             <img
               src="/images/Photo-Gallerie-3-1200.jpg"
-              alt="Spa"
+              alt={t('spa.spaAlt')}
               className="absolute left-0 top-0 h-[82%] w-[82%] rounded-2xl object-cover shadow-card"
               loading="lazy"
             />
             <img
               src="/images/Photo-Gallerie-4-1200.jpg"
-              alt="Ambiance spa"
+              alt={t('spa.spaAmbianceAlt')}
               className="absolute bottom-0 right-0 h-[56%] w-[52%] rounded-2xl border-[6px] border-cream object-cover shadow-card"
               loading="lazy"
             />

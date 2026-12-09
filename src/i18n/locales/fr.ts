@@ -38,6 +38,7 @@ const fr = {
     tagline: "Une adresse de charme au cœur de Toamasina",
   },
   home: {
+    heroAlt: "Marina Beach Toamasina — hôtel et piscine",
     introEyebrow: 'Bienvenue au Marina Beach',
     introTitle: "Un havre de sérénité et de raffinement au cœur de l’Atsinanana",
     introText:
@@ -179,6 +180,10 @@ const fr = {
     ctaTitle: 'Venez découvrir nos créations',
   },
   spa: {
+    poolAlt: 'Piscine',
+    poolGardenAlt: 'Piscine et jardin',
+    spaAlt: 'Spa',
+    spaAmbianceAlt: 'Ambiance spa',
     heroTitle: 'Piscine & Bien-être',
     heroSubtitle: "Offrez-vous une expérience unique, où chaque détail est pensé pour votre bien-être",
     poolEyebrow: 'La piscine',

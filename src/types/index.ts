@@ -28,6 +28,8 @@ export interface GalleryImage {
   id: string
   src: string
   alt: string
+  /** Texte alternatif anglais ; absent, on retombe sur `alt`. */
+  altEn?: string | null
   category: 'hero' | 'rooms' | 'restaurant' | 'pool' | 'spa' | 'events' | 'discover' | 'gallery'
 }
 

@@ -30,7 +30,7 @@ export default function Hero() {
         
         <img
           src="/images/Photo-restaurant-1.webp"
-          alt="Marina Beach Toamasina — hôtel et piscine"
+          alt={t('home.heroAlt')}
           width={1200}
           height={800}
           loading="eager"

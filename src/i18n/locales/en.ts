@@ -38,6 +38,7 @@ const en = {
     tagline: 'A charming address in the heart of Toamasina',
   },
   home: {
+    heroAlt: "Marina Beach Toamasina — hotel and pool",
     introEyebrow: 'Welcome to Marina Beach',
     introTitle: 'A haven of serenity and refinement in the heart of Atsinanana',
     introText:
@@ -179,6 +180,10 @@ const en = {
     ctaTitle: 'Come discover our creations',
   },
   spa: {
+    poolAlt: 'Swimming pool',
+    poolGardenAlt: 'Swimming pool and garden',
+    spaAlt: 'Spa',
+    spaAmbianceAlt: 'Spa atmosphere',
     heroTitle: 'Pool & Wellness',
     heroSubtitle: 'Enjoy a unique experience where every detail is designed for your wellbeing',
     poolEyebrow: 'The Pool',
