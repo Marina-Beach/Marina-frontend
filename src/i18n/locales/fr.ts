@@ -114,6 +114,7 @@ const fr = {
     availabilityAvailable: '{{count}} chambres disponibles',
     availabilityUnavailable: 'Complet pour ces dates',
     guests: 'voyageurs',
+    guestsLabel: 'Voyageurs',
     size: 'Superficie',
     view: 'Vue',
     bedType: 'Literie',

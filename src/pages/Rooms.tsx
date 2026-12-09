@@ -191,7 +191,7 @@ export default function Rooms() {
                 ))}
               </tr>
               <tr className="bg-cream/50">
-                <td className="px-6 py-4 font-medium text-gray-500">{t('rooms.guests')}</td>
+                <td className="px-6 py-4 font-medium text-gray-500">{t('rooms.guestsLabel')}</td>
                 {rooms.map((r) => (
                   <td key={r.id} className="px-6 py-4">{r.maxGuests}</td>
                 ))}

@@ -114,6 +114,7 @@ const en = {
     availabilityAvailable: '{{count}} rooms available',
     availabilityUnavailable: 'Fully booked for these dates',
     guests: 'guests',
+    guestsLabel: 'Guests',
     size: 'Size',
     view: 'View',
     bedType: 'Bed Type',
