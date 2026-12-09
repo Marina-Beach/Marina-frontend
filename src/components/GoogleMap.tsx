@@ -6,13 +6,13 @@ interface GoogleMapProps {
 /**
  * GoogleMap
  * ---------
- * Embeds an interactive Google Map centered on Toamasina (RN7, Route
- * d'Ambositra). Uses the no-API-key embed endpoint so it works out of
+ * Embeds an interactive Google Map centered on Toamasina (Boulevard Ratsimilaho,
+ * Salazamay Nord). Uses the no-API-key embed endpoint so it works out of
  * the box. To use a custom pin / Places API key, replace the iframe
  * `src` with your own Maps Embed API URL.
  */
 export default function GoogleMap({ className = '', height = '420px' }: GoogleMapProps) {
-  const query = encodeURIComponent("Marina Beach Toamasina, RN7 Route d'Ambositra, Toamasina, Madagascar")
+  const query = encodeURIComponent("Marina Beach Toamasina, Boulevard Ratsimilaho, Salazamay Nord, Toamasina, Madagascar")
 
   return (
     <div className={className} style={{ height }}>

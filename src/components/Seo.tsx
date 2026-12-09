@@ -162,13 +162,13 @@ export default function Seo() {
             url: `${SITE_URL}/`,
             image: OG_IMAGE,
             description: metadata?.description ?? pages['/'].fr.description,
-            telephone: '+261344904040',
-            email: 'marinabeach.resa@moov.mg',
+            telephone: '+261346140040',
+            email: 'reception@marinabeach.net',
             address: {
               '@type': 'PostalAddress',
-              streetAddress: 'RN7, Lot 512 C 61 Tsarasaotra, Route d’Ambositra',
+              streetAddress: 'Boulevard Ratsimilaho / Salazamay Nord',
               addressLocality: 'Toamasina',
-              postalCode: '110',
+              postalCode: '501',
               addressCountry: 'MG',
             },
             amenityFeature: ['Restaurant', 'Spa', 'Piscine', 'Wi-Fi gratuit', 'Salles de réunion'].map((name) => ({

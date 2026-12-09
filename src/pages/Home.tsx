@@ -131,7 +131,7 @@ export default function Home() {
                   <p className="mb-8 max-w-[330px] text-[15px] leading-7 text-white/75">{t(`home.${key}Text`)}</p>
                   <div className="mt-auto">
                     <Link
-                      to="/contact#booking"
+                      to={key === 'offer2' ? '/piscine-bien-etre#soins' : '/contact#booking'}
                       className="inline-flex items-center gap-3 border-b border-gold-500/50 pb-2 text-xs uppercase tracking-widest2 text-gold-400 transition-colors hover:border-gold-400 hover:text-gold-300"
                     >
                       {t('common.discoverMore')}

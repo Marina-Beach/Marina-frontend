@@ -24,7 +24,7 @@ import { api, resolveImageUrl } from '@/utils/api'
 
 const equipmentCards = [
   { key: 'equipment1', image: '/images/events/events/projector-room.jpg', icon: Projector },
-  { key: 'equipment2', image: '/images/events/events/audio-system-mixer.jpg', icon: Volume2 },
+  { key: 'equipment2', image: '/images/events/events/sonorisation-soiree.png', icon: Volume2 },
   { key: 'equipment3', image: '/images/events/events/wifi-router.jpg', icon: Wifi },
   { key: 'equipment4', image: '/images/events/events/climatisation.png', icon: Snowflake },
   { key: 'equipment5', image: '/images/events/events/catering-buffet.jpg', icon: Utensils },
@@ -73,7 +73,7 @@ export default function Events() {
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-gold-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">Loading event rooms...</p>
+          <p className="text-gray-600">{t('events.loadingRooms')}</p>
         </div>
       </div>
     )
@@ -83,9 +83,9 @@ export default function Events() {
     return (
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center">
-          <p className="text-red-600 mb-4">Failed to load event rooms: {error}</p>
+          <p className="text-red-600 mb-4">{t('events.loadError')}</p>
           <button onClick={() => window.location.reload()} className="btn-gold">
-            Retry
+            {t('events.retry')}
           </button>
         </div>
       </div>
@@ -213,7 +213,7 @@ export default function Events() {
                 </div>
               </AnimatedSection>
             )) : (
-              <p className="text-center text-gray-600 col-span-3">Event rooms not available at the moment.</p>
+              <p className="text-center text-gray-600 col-span-3">{t('events.noRooms')}</p>
             )}
           </div>
         </div>
@@ -237,27 +237,6 @@ export default function Events() {
               </span>
               <div className="absolute inset-x-0 bottom-0 p-6">
                 <h3 className="font-sans text-xl font-semibold leading-snug text-white md:text-2xl">{t(`events.${key}`)}</h3>
-                {key === 'equipment2' && (
-                  <p className="mt-2 text-[10px] leading-relaxed text-white/75">
-                    <a
-                      href="https://commons.wikimedia.org/wiki/File:Mackie_ONYX-2480,_VTC_conference_room_control_booth.jpg"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="underline underline-offset-2 hover:text-white"
-                    >
-                      Bill McCurdy
-                    </a>
-                    {' · '}
-                    <a
-                      href="https://creativecommons.org/licenses/by-sa/2.0/"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="underline underline-offset-2 hover:text-white"
-                    >
-                      CC BY-SA 2.0
-                    </a>
-                  </p>
-                )}
               </div>
             </article>
           ))}

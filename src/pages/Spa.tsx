@@ -1,3 +1,5 @@
+import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Clock } from 'lucide-react'
 import PageHero from '@/components/PageHero'
@@ -5,11 +7,25 @@ import AnimatedSection from '@/components/AnimatedSection'
 import SectionHeading from '@/components/SectionHeading'
 import ImageGallery from '@/components/ImageGallery'
 import { useGalleryImages } from '@/hooks/useGallery'
+import { api } from '@/utils/api'
+import { formatAriary } from '@/utils/helpers'
+import spaTreatments from '@/data/spa'
+import type { SpaTreatment } from '@/types'
 
 export default function Spa() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const english = i18n.resolvedLanguage?.startsWith('en')
+  // La carte s'affiche tout de suite avec les données locales ; celles du
+  // back-office la remplacent dès que l'API répond.
+  const [treatments, setTreatments] = useState<SpaTreatment[]>(spaTreatments)
   const poolImages = useGalleryImages('pool')
   const spaImages = useGalleryImages('spa')
+
+  useEffect(() => {
+    api.getSpa().then((response) => {
+      if (response.data?.length) setTreatments(response.data)
+    })
+  }, [])
 
   return (
     <>
@@ -81,6 +97,36 @@ export default function Spa() {
           </div>
         </div>
       </section>
+
+      {/* Treatment menu */}
+      <AnimatedSection id="soins" className="container-luxe scroll-mt-24 py-20 md:py-24">
+        <SectionHeading eyebrow={t('spa.spaEyebrow')} title={t('spa.treatmentsTitle')} />
+        <ul className="mx-auto mt-12 max-w-3xl divide-y divide-gray-200 border-y border-gray-200">
+          {treatments.map((treatment) => (
+            <li key={treatment.id} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-5">
+              <div>
+                <h3 className="font-sans text-lg font-medium text-charcoal">
+                  {(english ? treatment.nameEn : treatment.name) || t(`spa.${treatment.key}`)}
+                </h3>
+                <p className="mt-1 flex items-center gap-2 text-sm text-gray-500">
+                  <Clock size={14} className="text-gold-600" />
+                  {(english ? treatment.durationEn : treatment.duration) || t(`spa.${treatment.durationKey}`)}
+                </p>
+              </div>
+              <div className="flex items-center gap-6">
+                <span className="font-medium text-gold-700">{formatAriary(treatment.price, english ? 'en-GB' : 'fr-FR')}</span>
+                <Link
+                  to="/contact#booking"
+                  className="text-xs uppercase tracking-widest2 text-gold-600 underline-offset-4 transition-colors hover:text-gold-500 hover:underline"
+                >
+                  {t('spa.bookTreatment')}
+                </Link>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p className="mx-auto mt-6 max-w-3xl text-center text-xs text-gray-500">{t('spa.treatmentsNotice')}</p>
+      </AnimatedSection>
 
       {/* Gallery */}
       <section className="bg-cream py-20 md:py-24">

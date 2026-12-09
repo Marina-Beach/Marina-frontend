@@ -2,7 +2,7 @@
 
 Site web de luxe complet pour l'hôtel **Marina Beach Toamasina** (Madagascar), construit avec React + TypeScript + Vite + Tailwind CSS. Design inspiré de peninsula.com, palette bleu marine (#143369) / turquoise (#26A4B2) / blanc froid, contenu bilingue FR/EN, système de réservation, galeries photo, et formulaires de contact.
 
-> ℹ️ Note honnête : l'hôtel réel est classé **3 étoiles**. Ce site le présente en **5 étoiles** conformément à la demande explicite du client pour le positionnement marketing du nouveau site.
+> ℹ️ Classement : l'hôtel est classé **4 étoiles** (classement officiel). Tout le site est aligné sur ce classement.
 
 ---
 
@@ -332,7 +332,6 @@ Uploadez simplement le contenu du dossier `dist/` généré par `npm run build` 
 - **Aucun backend réel** : les formulaires (contact, réservation, demande d'événement) fonctionnent visuellement (validation, messages de succès) mais n'envoient rien à un vrai serveur — ils affichent la donnée dans la console navigateur (`F12 → Console`). Voir section 8 pour les connecter à une vraie API.
 - **Images temporaires** : toutes les photos sont des images libres de droits ou générées par IA, à remplacer par de vraies photos de l'établissement (voir section 4).
 - **`npm audit`** signale 4 vulnérabilités mineures (3 modérées, 1 haute) dans les dépendances `esbuild` (utilisé uniquement par le serveur de développement, sans impact en production) et `react-router` (redirection ouverte théorique, sans impact ici car le site n'a pas d'authentification). Une mise à jour majeure (`npm audit fix --force`) est possible mais implique des changements de version majeurs (Vite 6→8, React Router 6→7) qui n'ont pas été testés dans le cadre de cette livraison — à évaluer avant mise à jour.
-- **Positionnement "5 étoiles"** : l'établissement réel est classé 3 étoiles ; le site le présente en 5 étoiles à la demande explicite du client pour le repositionnement marketing.
 
 ---
 

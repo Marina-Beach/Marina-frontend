@@ -60,7 +60,7 @@ export default function Footer() {
           <ul className="space-y-3 text-sm">
             <li className="flex items-start gap-2">
               <MapPin size={16} className="mt-0.5 text-gold-500 shrink-0" />
-              <span>{t('footer.address')}</span>
+              <span>{t('contact.address')}</span>
             </li>
             <li className="flex items-center gap-2">
               <Phone size={16} className="text-gold-500 shrink-0" />

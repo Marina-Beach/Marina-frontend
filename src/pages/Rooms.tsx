@@ -93,7 +93,7 @@ export default function Rooms() {
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-gold-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">Loading rooms...</p>
+          <p className="text-gray-600">{t('rooms.loading')}</p>
         </div>
       </div>
     )
@@ -103,9 +103,9 @@ export default function Rooms() {
     return (
       <div className="flex items-center justify-center min-h-screen">
         <div className="text-center">
-          <p className="text-red-600 mb-4">Failed to load rooms: {error}</p>
+          <p className="text-red-600 mb-4">{t('rooms.loadError')}</p>
           <button onClick={() => window.location.reload()} className="btn-gold">
-            Retry
+            {t('rooms.retry')}
           </button>
         </div>
       </div>

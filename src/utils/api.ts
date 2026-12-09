@@ -169,24 +169,34 @@ async function sendRequest(
  * données locales de src/data/ afin que la page s'affiche quand même.
  * Dès que le backend répond, ce sont ses données qui sont utilisées.
  */
+const CONTENT_TIMEOUT_MS = 2500
+
 async function withFallback<T>(
-  call: () => Promise<ApiResponse<T>>,
+  call: (signal: AbortSignal) => Promise<ApiResponse<T>>,
   fallback: T
 ): Promise<ApiResponse<T>> {
-  const response = await call()
-  if (response.error || !response.data) {
-    return { data: fallback }
+  // Sans délai maximal, un backend lent ou éteint laisse la page sur son
+  // indicateur de chargement jusqu'au timeout du navigateur (plusieurs secondes).
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), CONTENT_TIMEOUT_MS)
+  try {
+    const response = await call(controller.signal)
+    if (response.error || !response.data) {
+      return { data: fallback }
+    }
+    return response
+  } finally {
+    clearTimeout(timer)
   }
-  return response
 }
 
 export const api = {
   // Content (avec repli sur les données locales)
-  getRooms: () => withFallback(() => request<any[]>('/content/rooms'), rooms as any[]),
-  getMenu: () => withFallback(() => request<any[]>('/content/menu'), menuSections as any[]),
-  getSpa: () => withFallback(() => request<any[]>('/content/spa'), spaTreatments as any[]),
-  getEvents: () => withFallback(() => request<any[]>('/content/events'), eventRooms as any[]),
-  getGallery: () => withFallback(() => request<any[]>('/content/gallery'), galleryImages as any[]),
+  getRooms: () => withFallback((signal) => request<any[]>('/content/rooms', { signal }), rooms as any[]),
+  getMenu: () => withFallback((signal) => request<any[]>('/content/menu', { signal }), menuSections as any[]),
+  getSpa: () => withFallback((signal) => request<any[]>('/content/spa', { signal }), spaTreatments as any[]),
+  getEvents: () => withFallback((signal) => request<any[]>('/content/events', { signal }), eventRooms as any[]),
+  getGallery: () => withFallback((signal) => request<any[]>('/content/gallery', { signal }), galleryImages as any[]),
   getDiscover: () => withFallback(
     () => request<{ activities: any[]; attractions: any[] }>('/content/discover'),
     discoverFallback,

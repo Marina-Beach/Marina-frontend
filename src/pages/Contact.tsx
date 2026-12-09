@@ -65,8 +65,7 @@ export default function Contact() {
                 </span>
                 <div className="pt-1">
                   <div className="mb-1 font-medium text-white">{t('contact.phoneInfoLabel')}</div>
-                  <a href="tel:+261344904040" className="block text-white/70 transition-colors hover:text-gold-300">+261 34 49 040 40</a>
-                  <a href="tel:+261204449040" className="mt-1 block text-white/70 transition-colors hover:text-gold-300">+261 20 44 490 40</a>
+                  <a href="tel:+261346140040" className="block text-white/70 transition-colors hover:text-gold-300">+261 34 61 400 40</a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -75,8 +74,8 @@ export default function Contact() {
                 </span>
                 <div className="min-w-0 pt-1">
                   <div className="mb-1 font-medium text-white">{t('contact.emailInfoLabel')}</div>
-                  <a href="mailto:marinabeach.resa@moov.mg" className="break-all text-white/70 transition-colors hover:text-gold-300">
-                    marinabeach.resa@moov.mg
+                  <a href="mailto:reception@marinabeach.net" className="break-all text-white/70 transition-colors hover:text-gold-300">
+                    reception@marinabeach.net
                   </a>
                 </div>
               </div>

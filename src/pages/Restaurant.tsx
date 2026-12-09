@@ -139,7 +139,7 @@ export default function Restaurant() {
                 </div>
               </div>
             )) : (
-              <p className="text-center text-gray-600">Menu not available at the moment.</p>
+              <p className="text-center text-gray-600">{t('restaurant.noMenu')}</p>
             )}
           </div>
         </div>

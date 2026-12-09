@@ -31,9 +31,9 @@ export const galleryImages: GalleryImage[] = [
   { id: 'events-2', src: '/images/Photo-Gallerie-1-1200.jpg', alt: 'Salle de conférence professionnelle', category: 'events' },
   { id: 'events-3', src: '/images/Photo-Gallerie-2-1200.jpg', alt: 'Espace de réception pour événements', category: 'events' },
 
-  { id: 'discover-1', src: '/images/discover/toamasina-1.jpg', alt: "Rue d'Toamasina avec architecture coloniale", category: 'discover' },
-  { id: 'discover-2', src: '/images/discover/toamasina-2.jpg', alt: 'Paysage des hauts-plateaux malgaches', category: 'discover' },
-  { id: 'discover-3', src: '/images/discover/toamasina-3.jpg', alt: "Vue d'Toamasina", category: 'discover' },
+  { id: 'discover-1', src: '/images/discover/toamasina-1.jpg', alt: "Rue de Toamasina avec architecture coloniale", category: 'discover' },
+  { id: 'discover-2', src: '/images/discover/toamasina-2.jpg', alt: 'Paysage de la côte Est de Madagascar', category: 'discover' },
+  { id: 'discover-3', src: '/images/discover/toamasina-3.jpg', alt: "Vue de Toamasina", category: 'discover' },
   { id: 'discover-4', src: '/images/discover/garden-1.jpg', alt: 'Jardin tropical luxuriant', category: 'discover' },
 
   { id: 'gallery-1', src: '/images/Photo-Gallerie-4-1200.jpg', alt: "Hall d'accueil élégant du Marina Beach", category: 'gallery' },
