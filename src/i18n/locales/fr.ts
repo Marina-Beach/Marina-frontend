@@ -39,7 +39,7 @@ const fr = {
   },
   home: {
     introEyebrow: 'Bienvenue au Marina Beach',
-    introTitle: "Un havre de sérénité et de raffinement au cœur du Atsinanana",
+    introTitle: "Un havre de sérénité et de raffinement au cœur de l’Atsinanana",
     introText:
       "<initial>I</initial>mplanté sur la côte Est de Madagascar, le long du Boulevard Ratsimilaho à Salazamay Nord à Toamasina, le Marina Beach vous ouvre ses portes face à l'océan Indien. À seulement 2 km de l'aéroport international et à quelques minutes du centre-ville, cet hôtel 4 étoiles vous invite à découvrir son cadre exceptionnel et élégant, et vous offre le meilleur service pour rendre votre séjour inoubliable. La proximité de la plage privée, le restaurant où le plaisir culinaire se démarque, le magnifique jardin et sa piscine font du Marina Beach une destination de premier choix à Toamasina.",
     servicesEyebrow: 'Nos services',
@@ -55,7 +55,7 @@ const fr = {
     highlightsEyebrow: 'Pourquoi nous choisir',
     highlightsTitle: 'Le Marina Beach en quelques mots',
     highlight1: 'Depuis 2012 à Toamasina',
-    highlight1Text: "Une adresse reconnue au cœur du Atsinanana, à Toamasina.",
+    highlight1Text: "Une adresse reconnue au cœur de l’Atsinanana, à Toamasina.",
     highlight2: 'Jardin & Piscine',
     highlight2Text: 'Un cadre paisible et verdoyant, propice à la détente.',
     highlight3: 'Service sur-mesure',
@@ -302,7 +302,7 @@ const fr = {
   },
   footer: {
     aboutTitle: 'Marina Beach Toamasina',
-    aboutText: "Une adresse de charme et de raffinement au cœur du Atsinanana, Madagascar.",
+    aboutText: "Une adresse de charme et de raffinement au cœur de l’Atsinanana, Madagascar.",
     linksTitle: 'Liens rapides',
     contactTitle: 'Contact',
     newsletterTitle: 'Newsletter',
