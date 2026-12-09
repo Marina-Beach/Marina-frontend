@@ -77,7 +77,7 @@ const en = {
     sister1Name: 'Hôtel La Colongette',
     sister1Location: 'Antsirabe',
     sister1Text: 'A unique place, steeped in history and authenticity.',
-    sister2Name: 'Royale Palace',
+    sister2Name: 'Royal Palace',
     sister2Location: 'Antsirabe',
     sister2Text: 'An elegant address in the heart of Antsirabe.',
     sister3Name: 'Hôtel Vezo Beach',
