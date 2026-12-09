@@ -78,7 +78,7 @@ export default function Footer() {
           <div className="text-white uppercase tracking-widest2 text-xs mb-5 font-medium">{t('footer.newsletterTitle')}</div>
           <p className="text-sm mb-4">{t('footer.newsletterText')}</p>
           {subscribed ? (
-            <p className="text-gold-400 text-sm">✓ Merci de votre inscription !</p>
+            <p className="text-gold-400 text-sm">✓ {t('footer.newsletterThanks')}</p>
           ) : (
             <form onSubmit={handleNewsletter} className="flex">
               <input
@@ -89,8 +89,8 @@ export default function Footer() {
                 placeholder={t('footer.newsletterPlaceholder')}
                 className="bg-white/10 border border-white/20 text-sm px-4 py-2.5 w-full focus:outline-none focus:border-gold-500 placeholder:text-white/40"
               />
-              <button type="submit" disabled={subscribing} className="bg-gold-500 hover:bg-gold-600 px-4 text-white transition-colors disabled:opacity-60" aria-label="Subscribe">
-                {subscribing ? '...' : '→'}
+              <button type="submit" disabled={subscribing} className="bg-gold-500 hover:bg-gold-600 px-4 text-xs font-medium uppercase tracking-wider text-white whitespace-nowrap transition-colors disabled:opacity-60">
+                {subscribing ? '...' : t('footer.newsletterButton')}
               </button>
             </form>
           )}

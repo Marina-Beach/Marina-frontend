@@ -309,6 +309,7 @@ const en = {
     newsletterText: 'Receive our exclusive offers and news.',
     newsletterPlaceholder: 'Your email address',
     newsletterButton: 'Subscribe',
+    newsletterThanks: 'Thank you for subscribing!',
     rights: 'All rights reserved.',
   },
   booking: {
