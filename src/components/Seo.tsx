@@ -77,6 +77,16 @@ const pages = {
       description: 'Contact Marina Beach Hotel in Toamasina to plan your stay, book a room or ask a question.',
     },
   },
+  '/confidentialite': {
+    fr: {
+      title: 'Politique de confidentialité | Marina Beach Toamasina',
+      description: 'Consultez la politique de confidentialité de Marina Beach Toamasina : données traitées, finalités, droits et préférences Google Maps.',
+    },
+    en: {
+      title: 'Privacy Policy | Marina Beach Toamasina',
+      description: 'Read Marina Beach Toamasina’s privacy policy, including data use, your rights and Google Maps preferences.',
+    },
+  },
 } as const
 
 function setMeta(attribute: 'name' | 'property', key: string, content: string) {

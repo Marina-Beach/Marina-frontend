@@ -57,6 +57,6 @@ body {
 
 /* React-datepicker overrides for luxury theme */
 .rdp-luxe .react-datepicker {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
   border-color: #BDE4E8;
 }

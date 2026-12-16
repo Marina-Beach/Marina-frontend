@@ -6,6 +6,7 @@ import { useBooking } from '@/hooks/useBooking'
 import { api } from '@/utils/api'
 import { formatDate, nightsBetween, toInputDate } from '@/utils/dateHelpers'
 import { validateEmail, validatePhone } from '@/utils/helpers'
+import PrivacyNotice from '@/components/PrivacyNotice'
 
 type Status = 'idle' | 'sending' | 'success' | 'error'
 type ReservationFormData = { name: string; email: string; phone: string }
@@ -153,6 +154,7 @@ export default function BookingReservationForm() {
         {status === 'sending' ? t('common.sending') : t('booking.confirmButton')}
       </button>
       <p className="text-xs leading-5 text-gray-500">{t('booking.confirmNotice')}</p>
+      <PrivacyNotice />
 
       {status === 'success' && (
         <div className="flex items-center gap-2 rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">

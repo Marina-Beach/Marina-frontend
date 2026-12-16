@@ -20,6 +20,7 @@ import { equipmentKeys } from '@/data/events'
 import type { EventFormData, EventRoom } from '@/types'
 import { validateEmail, validatePhone } from '@/utils/helpers'
 import { api, resolveImageUrl } from '@/utils/api'
+import PrivacyNotice from '@/components/PrivacyNotice'
 
 const equipmentCards = [
   { key: 'equipment1', image: '/images/events/events/projector-room.jpg', icon: Projector },
@@ -366,6 +367,7 @@ export default function Events() {
                     {status !== 'sending' && <ArrowRight size={17} />}
                   </button>
                 </div>
+                <PrivacyNotice />
               </form>
             )}
           </div>

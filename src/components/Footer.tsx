@@ -3,12 +3,15 @@ import { useTranslation } from 'react-i18next'
 import { Facebook, Instagram, MapPin, Phone, Mail } from 'lucide-react'
 import { useState } from 'react'
 import { api } from '@/utils/api'
+import PrivacyNotice from '@/components/PrivacyNotice'
+import { openPrivacySettings } from '@/utils/privacy'
 
 export default function Footer() {
   const { t } = useTranslation()
   const [email, setEmail] = useState('')
   const [subscribed, setSubscribed] = useState(false)
   const [subscribing, setSubscribing] = useState(false)
+  const [newsletterConsent, setNewsletterConsent] = useState(false)
 
   const handleNewsletter = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -17,6 +20,7 @@ export default function Footer() {
       await api.subscribeNewsletter(email)
       setSubscribed(true)
       setEmail('')
+      setNewsletterConsent(false)
     } catch {
       console.error('[Marina Beach] Newsletter signup failed')
     } finally {
@@ -80,18 +84,25 @@ export default function Footer() {
           {subscribed ? (
             <p className="text-gold-400 text-sm">✓ {t('footer.newsletterThanks')}</p>
           ) : (
-            <form onSubmit={handleNewsletter} className="flex">
+            <form onSubmit={handleNewsletter} className="space-y-3">
+              <div className="flex">
               <input
                 type="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder={t('footer.newsletterPlaceholder')}
+                aria-label={t('footer.newsletterPlaceholder')}
                 className="bg-white/10 border border-white/20 text-sm px-4 py-2.5 w-full focus:outline-none focus:border-gold-500 placeholder:text-white/40"
               />
-              <button type="submit" disabled={subscribing} className="bg-gold-500 hover:bg-gold-600 px-4 text-xs font-medium uppercase tracking-wider text-white whitespace-nowrap transition-colors disabled:opacity-60">
+              <button type="submit" disabled={subscribing || !newsletterConsent} className="bg-gold-500 hover:bg-gold-600 px-4 text-xs font-medium uppercase tracking-wider text-white whitespace-nowrap transition-colors disabled:opacity-60">
                 {subscribing ? '...' : t('footer.newsletterButton')}
               </button>
+              </div>
+              <label className="flex items-start gap-2 text-xs leading-5 text-white/70">
+                <input type="checkbox" required checked={newsletterConsent} onChange={(event) => setNewsletterConsent(event.target.checked)} className="mt-1 accent-yellow-600" />
+                <span>{t('footer.newsletterConsent')} <Link to="/confidentialite" className="underline underline-offset-2 hover:text-white">{t('footer.privacyLink')}</Link></span>
+              </label>
             </form>
           )}
         </div>
@@ -100,7 +111,10 @@ export default function Footer() {
       <div className="border-t border-white/10 py-6">
         <div className="container-luxe flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-white/50">
           <span>© {new Date().getFullYear()} Marina Beach Toamasina. {t('footer.rights')}</span>
-          <span>Madagascar</span>
+          <div className="flex items-center gap-4">
+            <Link to="/confidentialite" className="hover:text-white transition-colors">{t('footer.privacyLink')}</Link>
+            <button type="button" onClick={openPrivacySettings} className="hover:text-white transition-colors">{t('footer.privacySettings')}</button>
+          </div>
         </div>
       </div>
     </footer>

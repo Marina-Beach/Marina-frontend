@@ -4,6 +4,7 @@ import { CheckCircle, AlertCircle } from 'lucide-react'
 import type { ContactFormData } from '@/types'
 import { validateEmail, validatePhone } from '@/utils/helpers'
 import { api } from '@/utils/api'
+import PrivacyNotice from '@/components/PrivacyNotice'
 
 type Status = 'idle' | 'sending' | 'success' | 'error'
 
@@ -140,6 +141,7 @@ export default function ContactForm() {
       <button type="submit" disabled={status === 'sending'} className="btn-gold w-full sm:w-auto disabled:opacity-60">
         {status === 'sending' ? t('common.sending') : t('contact.submitButton')}
       </button>
+      <PrivacyNotice />
 
       {status === 'success' && (
         <div className="flex items-center gap-2 rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">

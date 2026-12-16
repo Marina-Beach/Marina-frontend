@@ -317,6 +317,9 @@ const fr = {
     newsletterPlaceholder: 'Votre adresse e-mail',
     newsletterButton: "S'inscrire",
     newsletterThanks: 'Merci de votre inscription !',
+    newsletterConsent: 'J’accepte de recevoir la newsletter et j’ai pris connaissance de la politique de confidentialité.',
+    privacyLink: 'Confidentialité',
+    privacySettings: 'Préférences de confidentialité',
     rights: 'Tous droits réservés.',
   },
   booking: {

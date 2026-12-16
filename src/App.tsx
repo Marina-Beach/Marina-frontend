@@ -9,7 +9,9 @@ import Spa from '@/pages/Spa'
 import Events from '@/pages/Events'
 import Discover from '@/pages/Discover'
 import Contact from '@/pages/Contact'
+import PrivacyPolicy from '@/pages/PrivacyPolicy'
 import Seo from '@/components/Seo'
+import PrivacyConsent from '@/components/PrivacyConsent'
 
 /**
  * Le back-office est chargé à la demande.
@@ -65,10 +67,12 @@ export default function App() {
           <Route path="/reunions-evenements" element={<Events />} />
           <Route path="/decouvrir-toamasina" element={<Discover />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/confidentialite" element={<PrivacyPolicy />} />
           </Routes>
         </main>
       )}
       {!adminArea && <Footer />}
+      {!adminArea && <PrivacyConsent />}
     </div>
   )
 }

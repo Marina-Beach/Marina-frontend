@@ -20,8 +20,8 @@ export default {
         charcoal: '#143369',
       },
       fontFamily: {
-        serif: ['"Playfair Display"', 'Georgia', 'serif'],
-        sans: ['"Inter"', '-apple-system', 'sans-serif'],
+        serif: ['Georgia', '"Times New Roman"', 'serif'],
+        sans: ['system-ui', '-apple-system', '"Segoe UI"', 'sans-serif'],
       },
       letterSpacing: {
         widest2: '0.3em',
